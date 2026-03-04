@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../BACKEND_TIENDA_NODE_MYSQL-20260225T233349Z-3-001"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "frontend-apicrud-20260226T011006Z-3-001"
+	}
+}
